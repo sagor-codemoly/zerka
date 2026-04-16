@@ -22,12 +22,12 @@ export function NewClientForm() {
 
   return (
     <form action={formAction} className="space-y-4">
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         <Field name="firstName" label="Förnamn" required />
         <Field name="lastName" label="Efternamn" required />
       </div>
       <Field name="dateOfBirth" label="Födelsedatum" type="date" />
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         <Field name="phone" label="Telefon" />
         <Field name="email" label="E-post" type="email" />
       </div>

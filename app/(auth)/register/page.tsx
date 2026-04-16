@@ -45,7 +45,7 @@ export default function RegisterPage() {
       <h1 className="text-2xl font-semibold text-ios-label">{t("title")}</h1>
 
       <form action={formAction} className="space-y-4">
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <Field id="firstName" name="firstName" label={t("firstName")} error={fieldError("firstName")} required />
           <Field id="lastName" name="lastName" label={t("lastName")} error={fieldError("lastName")} required />
         </div>

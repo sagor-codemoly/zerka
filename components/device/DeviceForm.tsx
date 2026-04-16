@@ -96,7 +96,7 @@ export function DeviceForm({ initial }: Props) {
       className="space-y-5"
     >
       <Section title="Identitet">
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <F label="Tillverkare">
             <Input
               value={form.identity.manufacturer}
@@ -131,7 +131,7 @@ export function DeviceForm({ initial }: Props) {
             }
           />
         </F>
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <F label="Utrustningstyp">
             <Select
               value={form.identity.equipmentType}
@@ -238,7 +238,7 @@ export function DeviceForm({ initial }: Props) {
             }
           />
         </F>
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <F label="Leveransdatum">
             <Input
               type="date"
@@ -309,7 +309,7 @@ export function DeviceForm({ initial }: Props) {
             ))
           )}
         </div>
-        <div className="grid grid-cols-2 gap-2">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
           <Input
             placeholder="Namn (t.ex. CE-cert)"
             value={newCertName}
@@ -332,7 +332,7 @@ export function DeviceForm({ initial }: Props) {
       </Section>
 
       <Section title="Övrigt">
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <F label="Antal handstycken">
             <Input
               type="number"

@@ -311,7 +311,7 @@ export function TreatmentWizard({ isConsultation = false }: Props) {
       canAdvance: () => true, // no hard validation per spec
       render: () => (
         <div className="space-y-4">
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="space-y-1">
               <Label>Utförare</Label>
               <Input
@@ -354,7 +354,7 @@ export function TreatmentWizard({ isConsultation = false }: Props) {
             />
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="space-y-1">
               <Label>Antal pulser</Label>
               <Select

@@ -74,7 +74,7 @@ export function ClientInfoEditor({ client }: { client: ClientDTO }) {
 
   return (
     <div className="space-y-3 rounded-xl bg-ios-cellBg p-4">
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         <FormField label="Förnamn">
           <Input
             value={form.firstName}
@@ -95,7 +95,7 @@ export function ClientInfoEditor({ client }: { client: ClientDTO }) {
           onChange={(e) => patch("dateOfBirth", e.target.value)}
         />
       </FormField>
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         <FormField label="Telefon">
           <Input value={form.phone} onChange={(e) => patch("phone", e.target.value)} />
         </FormField>

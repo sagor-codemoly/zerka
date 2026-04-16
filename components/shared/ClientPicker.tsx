@@ -106,7 +106,7 @@ export function ClientPicker({ selectedId, onSelect }: Props) {
         </Button>
       ) : (
         <div className="space-y-3 rounded-xl bg-ios-cellBg p-4">
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Field label="Förnamn" value={newFirst} onChange={setNewFirst} />
             <Field label="Efternamn" value={newLast} onChange={setNewLast} />
           </div>

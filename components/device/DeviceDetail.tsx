@@ -190,7 +190,7 @@ function ActionsPanel({ device }: { device: DeviceDTO }) {
 
       {showAdd ? (
         <div className="mb-3 space-y-3 rounded-xl bg-ios-cellBg p-4">
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="space-y-1">
               <Label>Datum</Label>
               <Input
@@ -323,7 +323,7 @@ function DeviationsPanel({ device }: { device: DeviceDTO }) {
 
       {showAdd ? (
         <div className="mb-3 space-y-3 rounded-xl bg-ios-cellBg p-4">
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="space-y-1">
               <Label>Datum</Label>
               <Input
