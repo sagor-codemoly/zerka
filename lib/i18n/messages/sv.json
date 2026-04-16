@@ -1,0 +1,76 @@
+{
+  "common": {
+    "appName": "Zerka",
+    "back": "Tillbaka",
+    "next": "Nästa",
+    "save": "Spara",
+    "cancel": "Avbryt",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "close": "Stäng",
+    "continue": "Fortsätt",
+    "finalize": "Slutför",
+    "loading": "Laddar …",
+    "accessDenied": "Åtkomst nekad",
+    "signOut": "Logga ut",
+    "signIn": "Logga in",
+    "register": "Registrera"
+  },
+  "auth": {
+    "login": {
+      "title": "Logga in",
+      "email": "E-post",
+      "password": "Lösenord",
+      "submit": "Logga in",
+      "noAccount": "Har du inget konto?",
+      "createAccount": "Skapa konto",
+      "invalidCredentials": "Felaktig e-post eller lösenord"
+    },
+    "register": {
+      "title": "Skapa konto",
+      "firstName": "Förnamn",
+      "lastName": "Efternamn",
+      "companyName": "Företagsnamn",
+      "orgNumber": "Organisationsnummer",
+      "email": "E-post",
+      "phone": "Telefon (valfritt)",
+      "password": "Lösenord",
+      "passwordConfirm": "Bekräfta lösenord",
+      "gdprLabel": "Jag samtycker till att Zerka behandlar mina personuppgifter enligt integritetspolicyn.",
+      "gdprReadMore": "Läs mer",
+      "submit": "Registrera",
+      "haveAccount": "Har du redan ett konto?",
+      "signInLink": "Logga in",
+      "passwordMismatch": "Lösenorden matchar inte",
+      "orgNumberInvalid": "Organisationsnumret ska innehålla exakt 10 siffror",
+      "emailTaken": "E-postadressen används redan"
+    }
+  },
+  "home": {
+    "sections": {
+      "treatment": "BEHANDLING",
+      "controls": "KONTROLLER",
+      "register": "REGISTER",
+      "appearance": "UTSEENDE"
+    },
+    "items": {
+      "newTreatment": "Ny behandling",
+      "newConsultation": "Ny konsultation",
+      "yourClients": "Dina kunder",
+      "deliveryInspection": "Leveranskontroll",
+      "functionalCheck": "Funktionskontroll",
+      "yourMachines": "Dina maskiner",
+      "theme": "Tema",
+      "language": "Språk"
+    }
+  },
+  "theme": {
+    "light": "Ljust",
+    "dark": "Mörkt",
+    "system": "Systemets"
+  },
+  "language": {
+    "sv": "Svenska",
+    "en": "English"
+  }
+}

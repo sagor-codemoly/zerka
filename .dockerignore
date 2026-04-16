@@ -1,0 +1,9 @@
+**/node_modules
+.next
+.git
+.env
+.env.local
+All references
+docker
+README.md
+*.log

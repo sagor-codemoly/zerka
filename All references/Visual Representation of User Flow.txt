@@ -1,0 +1,149 @@
+Visual Representation of User Flow
+Below is a simplified visual user flow diagram based on the provided information. It captures the key steps and interactions for unauthenticated and authenticated users, as well as the various wizards, client management, device register, and inspections.
+
+1. Unauthenticated User Flow
+Landing (Auth.tsx)
+├── Login Form → email + password → Home Screen
+└── Register Form → personal details + GDPR consent → email verification → Login
+
+2. Authenticated User – Home Screen
+HOME SCREEN
+├── BEHANDLING (Treatment)
+│   ├── "Ny behandling" → TreatmentWizard (8-step wizard)
+│   ├── "Ny konsultation" → ConsultationWizard (6-step wizard)
+│   └── "Dina kunder" → ClientList → ClientDetail (tabbed card)
+│
+├── KONTROLLER (Inspections)
+│   ├── "Leveranskontroll" → DeliveryRegister → StepWizard (5-step delivery inspection)
+│   └── "Funktionskontroll" → FunctionalCheckRegister → FunctionalCheckWizard
+│
+├── REGISTER
+│   └── "Dina maskiner" → DeviceList → DeviceDetail / DeviceForm
+│
+└── UTSEENDE (Appearance)
+    └── Light / Dark / System theme toggle
+
+
+3. Treatment Wizard (8 Steps)
+Step 1: SELECT CLIENT
+  └── Search existing clients OR create new inline
+
+Step 2: TREATMENT TYPE & SKIN TYPE
+  ├── Select treatment type (dropdown, 10 predefined + "Annat")
+  ├── Select treatment areas (multi-select, 22 body zones + "Övrigt")
+  └── Select Fitzpatrick skin type (I–VI)
+
+Step 3: CONTRAINDICATIONS / PRE-ASSESSMENT
+  ├── 15 yes/no contraindication questions
+  ├── Medication free-text field
+  ├── 6 information-given checkboxes
+  ├── Photography consent checkbox
+  └── Risk assessment approval toggle
+
+Step 4: CONSENT & SIGNATURE
+  ├── Clinic name (text input)
+  ├── Clinic org number (validated: exactly 10 digits)
+  ├── Free-text notes
+  └── Digital signature canvas (touch/mouse drawing)
+
+Step 5: TREATMENT PARAMETERS
+  ├── Practitioner name
+  ├── Treatment occasion (text)
+  ├── Date (max today)
+  ├── Machine selection (from registered devices dropdown)
+  ├── Wavelengths (multi-select from 22 common wavelengths + custom text)
+  ├── Pulse count (select 1–6)
+  ├── Cooling used (yes/no)
+  ├── 5 parameter rows, each with "Recommended" and "Actual" dropdowns:
+  │   ├── Energitäthet (Fluence): 1–400 J/cm²
+  │   ├── Pulsenergi (Pulse energy): 1–1000 mJ
+  │   ├── Spotstorlek (Spot size): 1–50 mm
+  │   ├── Frekvens (Frequency): 1–20 Hz
+  │   └── Pulsbredd (Pulse width): 0.1–600 ms/µs/ns/ps/s
+  └── Pulse width unit selector (s, ms, µs, ns, ps)
+
+Step 6: PHOTOS
+  ├── Before photos (camera capture or file upload)
+  └── After photos (camera capture or file upload)
+
+Step 7: AFTERCARE
+  ├── 9 aftercare checklist items with "Check all"
+  └── Additional aftercare notes (free text)
+
+Step 8: SUMMARY
+  ├── Review all entered data
+  ├── Generate PDF
+  ├── Email PDF
+  └── Finalize treatment
+
+
+4. Consultation Wizard (6 Steps)
+Step 1: Select Client
+Step 2: Treatment Type & Skin Type
+Step 3: Contraindications
+Step 4: Consent & Signature
+Step 5: Photos (before only)
+Step 6: Aftercare
+
+
+5. Client Card (ClientDetail)
+Accessed from: ClientList → tap client row
+
+5 tabs:
+├── Info (Name, DOB, phone, email, skin type, allergies, medical conditions, medications. Editable inline.)
+├── Behandlingar (Treatments) → Tap → full detail view with PDF/email.
+├── Konsultationer (Consultations) → Tap → detail view.
+├── Händelselogg (Event Log) → Chronological list of all treatments + consent forms with delete capability.
+└── Kommentarer (Notes) → Client personal notes display.
+
+
+6. Delivery Inspection (StepWizard)
+Step 0: BASIC INFO
+  ├── Clinic name, organization, org number, address, room
+  ├── Date, time, performed by
+  ├── Inspection type (delivery/functional/combined)
+  ├── Equipment type (laser/IPL/RF/EMF/ultrasound/combination/other)
+  ├── Radiation source type (Class 4 laser, Class 3B, IPL, RF, etc.)
+  ├── Wavelengths (multi-select)
+  ├── Manufacturer, model, serial number
+  ├── Supplier, delivery date, in-service date
+  ├── Intended treatments (multi-select from 11 options)
+  ├── Handpieces count
+  ├── Used equipment? (yes/no → additional doc requirements)
+  └── Recall check completed
+
+Step 1: UNPACK & CHECK (checklist)
+Step 2: START & TEST SAFETY (checklist)
+Step 3: TEST FUNCTIONALITY (checklist)
+Step 4: SUMMARY
+  ├── Delivery result: Approved / Approved with remark / Not approved
+  ├── Function result: same options
+  ├── Use decision: May use / May use after action / Must not use
+  ├── Final notes
+  └── Save / generate report
+
+
+
+7. Functional Check (FunctionalCheckWizard)
+Step 1: MACHINE INFO
+  ├── Machine name
+  ├── Serial number
+  ├── Reason for check (dropdown: periodic, after repair, after incident, other)
+  └── Service protocol uploaded (yes/no)
+
+Step 2: CHECK QUESTIONS (9 yes/no)
+  ├── Starts without error
+  ├── No strange sounds
+  ├── No abnormal vibrations
+  ├── No leakage
+  ├── Emergency stop works
+  ├── Safety interlock works
+  ├── Fires correctly
+  ├── Energy level correct
+  └── Cooling works
+
+Step 3: RESULT
+  ├── Overall result: Approved / Not approved
+  ├── Deviation notes (free text)
+  ├── Action taken (free text)
+  └── Save → generates PDF, option to email

@@ -1,0 +1,27 @@
+export const TREATMENT_AREAS = [
+  "Ansikte",
+  "Panna",
+  "Kind",
+  "Haka",
+  "Överläpp",
+  "Näsa",
+  "Hals",
+  "Nacke",
+  "Dekolletage",
+  "Bröst",
+  "Axlar",
+  "Överarmar",
+  "Underarmar",
+  "Händer",
+  "Rygg",
+  "Mage",
+  "Ljumskar",
+  "Rumpa",
+  "Lår",
+  "Underben",
+  "Fötter",
+  "Bikinilinjen",
+  "Övrigt",
+] as const;
+
+export type TreatmentArea = (typeof TREATMENT_AREAS)[number];

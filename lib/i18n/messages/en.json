@@ -1,0 +1,76 @@
+{
+  "common": {
+    "appName": "Zerka",
+    "back": "Back",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "continue": "Continue",
+    "finalize": "Finalize",
+    "loading": "Loading…",
+    "accessDenied": "Access denied",
+    "signOut": "Sign out",
+    "signIn": "Sign in",
+    "register": "Register"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account?",
+      "createAccount": "Create account",
+      "invalidCredentials": "Invalid email or password"
+    },
+    "register": {
+      "title": "Create account",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "companyName": "Company name",
+      "orgNumber": "Organization number",
+      "email": "Email",
+      "phone": "Phone (optional)",
+      "password": "Password",
+      "passwordConfirm": "Confirm password",
+      "gdprLabel": "I consent to Zerka processing my personal data per the privacy policy.",
+      "gdprReadMore": "Read more",
+      "submit": "Register",
+      "haveAccount": "Already have an account?",
+      "signInLink": "Sign in",
+      "passwordMismatch": "Passwords do not match",
+      "orgNumberInvalid": "Organization number must be exactly 10 digits",
+      "emailTaken": "Email is already in use"
+    }
+  },
+  "home": {
+    "sections": {
+      "treatment": "TREATMENT",
+      "controls": "CONTROLS",
+      "register": "REGISTER",
+      "appearance": "APPEARANCE"
+    },
+    "items": {
+      "newTreatment": "New treatment",
+      "newConsultation": "New consultation",
+      "yourClients": "Your clients",
+      "deliveryInspection": "Delivery inspection",
+      "functionalCheck": "Functional check",
+      "yourMachines": "Your machines",
+      "theme": "Theme",
+      "language": "Language"
+    }
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "sv": "Svenska",
+    "en": "English"
+  }
+}
